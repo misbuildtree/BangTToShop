@@ -12,10 +12,9 @@
 |---|---|
 | Windows 10 / 11 (64비트) | `BangTToShop-Setup.exe` |
 | macOS (Apple 실리콘) | `BangTToShop-arm64.dmg` |
-| macOS (Intel) | `BangTToShop-x64.dmg` |
 
 - 코드 서명이 없어서 Windows에서 처음 실행할 때 "Windows의 PC 보호" 창이 뜰 수 있습니다. **[추가 정보] → [실행]**을 누르세요.
-- macOS에서 "확인되지 않은 개발자" 경고가 뜨면 응용 프로그램 폴더의 방또샵을 **우클릭 → [열기]**로 한 번 실행하세요.
+- macOS에서는 Apple 공증을 받지 않아 처음 실행할 때 "BangTToShop을(를) 열 수 없음" 창이 뜹니다. **[완료]**로 닫고(휴지통으로 옮기지 마세요) **시스템 설정 → 개인정보 보호 및 보안** 맨 아래의 **[그래도 열기]**를 누른 뒤 암호를 입력하세요. 버튼이 보이지 않으면 터미널에서 `xattr -cr /Applications/BangTToShop.app`을 한 번 실행한 뒤 다시 여세요.
 
 ## 특징
 
