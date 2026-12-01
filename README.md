@@ -21,6 +21,7 @@
 - PSD 파일을 레이어 그대로 열고 저장
 - 레이어, 마스크, 레이어 스타일, 조정, 필터
 - 선택·자르기·변형·브러시·텍스트·도형 등 편집 도구
+- RGB·CMYK·인덱스 색상(최대 256색) 모드, 팔레트를 고르는 GIF 내보내기
 - 사진, 디자인 파일, 카메라 RAW까지 폭넓은 형식 지원
 - 모든 작업을 내 컴퓨터에서 처리
 
@@ -43,6 +44,7 @@
 - **PDF.js** (PDF, AI) — Apache License 2.0 (https://github.com/mozilla/pdf.js)
 - **UTIF.js** (TIFF) — MIT License (https://github.com/photopea/UTIF.js)
 - **fflate** — MIT License (https://github.com/101arrowz/fflate)
+- **Material Symbols** (창 버튼 아이콘) — Apache License 2.0 (https://github.com/google/material-design-icons)
 - **LibRaw-Wasm** (카메라 RAW) — ISC License (https://github.com/ybouane/LibRaw-Wasm)
   - LibRaw: GNU LGPL v2.1 또는 CDDL v1.0 (https://github.com/LibRaw/LibRaw)
 - **libheif-js** (HEIC, libheif·libde265 포함) — GNU LGPL v3 ([LGPL-3.0.txt](LGPL-3.0.txt))
