@@ -60,7 +60,7 @@ Copyright (c) 2026 BangTToShop. All rights reserved.
       https://github.com/photopea/UTIF.js
   - fflate (압축 해제) - MIT License
       https://github.com/101arrowz/fflate
-  - Material Symbols (창 버튼 아이콘) - Apache License 2.0
+  - Material Symbols (일부 아이콘) - Apache License 2.0
       https://github.com/google/material-design-icons
   - LibRaw-Wasm (카메라 RAW 읽기) - ISC License
       https://github.com/ybouane/LibRaw-Wasm
